@@ -1,40 +1,55 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useForm } from 'react-hook-form';
-import { Send, Mail, Link, GitFork, MapPin, Loader2, CheckCircle } from 'lucide-react';
+import { Send, Mail, Link, GitFork, MapPin, Phone, Loader2, CheckCircle, AlertCircle } from 'lucide-react';
 import { SectionLabel } from './ui/SectionLabel';
 import { Button } from './ui/Button';
 import emailjs from '@emailjs/browser';
 
 const contactInfo = [
   { icon: Mail, label: 'Email', value: 'patelhariom700025@gmail.com' },
+  { icon: Phone, label: 'Phone', value: '+91 7000258255' },
   { icon: Link, label: 'LinkedIn', value: 'https://www.linkedin.com/in/hariom-patel-74b0b124a/' },
   { icon: GitFork, label: 'GitHub', value: 'https://github.com/HariomPatel2002' },
-  { icon: MapPin, label: 'Location', value: 'Sinhasha, IT Park, Plot No 31 & 34, Indore - Dhar Rd, Sinhasa, Indore, Madhya Pradesh 452009' }
+  { icon: MapPin, label: 'Location', value: 'Indore, Madhya Pradesh, India' }
 ];
 
 export const Contact = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [sendError, setSendError] = useState('');
   
   const { register, handleSubmit, formState: { errors }, reset } = useForm();
 
   const onSubmit = async (data) => {
     setIsSubmitting(true);
+    setSendError('');
+
+    const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+    const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+    const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
+
+    if (!serviceId || !templateId || !publicKey ||
+      [serviceId, templateId, publicKey].some((value) => value.includes('your_'))) {
+      setSendError('Email service is not configured yet.');
+      setIsSubmitting(false);
+      return;
+    }
     
     try {
       const templateParams = {
         from_name: data.name,
         from_email: data.email,
+        reply_to: data.email,
         subject: data.subject,
         message: data.message
       };
 
       await emailjs.send(
-        import.meta.env.VITE_EMAILJS_SERVICE_ID,
-        import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+        serviceId,
+        templateId,
         templateParams,
-        import.meta.env.VITE_EMAILJS_PUBLIC_KEY
+        publicKey
       );
 
       setIsSubmitted(true);
@@ -42,6 +57,7 @@ export const Contact = () => {
       setTimeout(() => setIsSubmitted(false), 5000);
     } catch (error) {
       console.error('Failed to send email:', error);
+      setSendError('Message could not be sent. Please email me directly.');
     } finally {
       setIsSubmitting(false);
     }
@@ -165,6 +181,20 @@ export const Contact = () => {
                   className="text-green text-sm text-center"
                 >
                   Message sent! I'll get back to you soon.
+                </motion.p>
+              )}
+
+              {sendError && (
+                <motion.p
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  className="flex items-center justify-center gap-2 text-red-400 text-sm text-center"
+                >
+                  <AlertCircle size={16} />
+                  {sendError}{' '}
+                  <a className="underline" href="mailto:patelhariom700025@gmail.com">
+                    Email directly
+                  </a>
                 </motion.p>
               )}
             </form>

@@ -1,9 +1,8 @@
-import { GitFork, Link, MessageCircle } from 'lucide-react';
+import { GitFork, Link } from 'lucide-react';
 
 const socialLinks = [
-  { icon: GitFork, href: 'https://github.com/yourname' },
-  { icon: Link, href: 'https://linkedin.com/in/yourname' },
-  { icon: MessageCircle, href: 'https://twitter.com/yourname' }
+  { icon: GitFork, href: 'https://github.com/HariomPatel2002' },
+  { icon: Link, href: 'https://www.linkedin.com/in/hariom-patel-74b0b124a/' }
 ];
 
 export const Footer = () => {
@@ -11,11 +10,11 @@ export const Footer = () => {
     <footer className="py-8 px-4 border-t border-border bg-background">
       <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
         <a href="#" className="font-mono text-lg text-accent font-bold">
-          {'<YourName />'}
+          {'<HariomPatel />'}
         </a>
 
         <p className="text-gray-500 text-sm text-center">
-          Built with React + Tailwind • 2024
+          Built with React + Tailwind • 2026
         </p>
 
         <div className="flex items-center gap-4">
