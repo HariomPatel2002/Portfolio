@@ -1,25 +1,24 @@
 export const skills = {
   frontend: [
-    'React.js', 'Next.js', 'Angular', 'Redux Toolkit', 'TypeScript',
-    'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Bootstrap', 'Tailwind CSS'
+    'React.js', 'Next.js', 'Redux Toolkit', 'TypeScript',
+    'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Tailwind CSS'
   ],
   backend: [
-    'Node.js', 'Express.js', 'REST APIs'
+    'Node.js', 'Express.js', 'REST APIs', 'Microservices', 'Python'
   ],
   languages: [
-    'Python', 'C', 'C++'
+    'JavaScript', 'TypeScript', 'Python', 'SQL'
   ],
   databases: [
-    'MongoDB', 'MySQL', 'PostgreSQL'
+    'MySQL', 'MongoDB', 'Redis', 'Sequelize ORM'
   ],
   cloud: [
-    'AWS', 'AWS Lambda', 'Amazon S3', 'Amazon EC2', 'CloudFront',
-    'Amazon RDS', 'DynamoDB', 'CloudWatch', 'AWS IAM',
-    'Cloudflare', 'Docker', 'Serverless Framework', 'Linux'
+    'AWS Lambda', 'Amazon S3', 'Amazon EC2', 'Amazon RDS',
+    'API Gateway', 'Serverless Framework', 'Docker', 'Git', 'GitHub Actions'
   ],
   tools: [
-    'Firebase', 'Keycloak', 'Twilio', 'SendGrid', 'Stripe',
-    'JWT', 'Postman', 'Git', 'GitHub', 'Bitbucket', 'Power BI', 'Jira'
+    'Stripe', 'PayPal', 'Keycloak', 'SendGrid', 'Calendly',
+    'Webhooks', 'JWT', 'Postman'
   ]
 };
 

@@ -3,16 +3,16 @@ import { Coffee, Music, MapPin, Rocket } from 'lucide-react';
 import { SectionLabel } from './ui/SectionLabel';
 
 const stats = [
-  { value: '2', label: 'Projects' },
-  { value: '5+', label: 'Technologies' },
+  { value: '2', label: 'Years Experience' },
+  { value: '3', label: 'Featured Projects' },
   { value: '100%', label: 'Commitment' }
 ];
 
 const funFacts = [
   { icon: Coffee, text: 'Coffee-driven developer' },
-  { icon: Music, text: 'Built a music streaming app' },
-  { icon: MapPin, text: 'Based in India' },
-  { icon: Rocket, text: 'Open to remote work' }
+  { icon: Music, text: 'Built production applications' },
+  { icon: MapPin, text: 'Based in Indore, India' },
+  { icon: Rocket, text: 'B.Tech CSE • 2025' }
 ];
 
 export const About = () => {
@@ -50,10 +50,10 @@ export const About = () => {
 
             <div className="space-y-4 text-gray-400">
               <p>
-                I'm a Full Stack Developer with hands-on experience building production-ready web applications from scratch.
+                I'm a Full Stack Engineer with 2 years of experience designing and deploying scalable RESTful APIs, cloud-native microservices, and responsive web applications.
               </p>
               <p>
-                I've built Musify — a full Spotify-like music streaming platform with Node.js, React and MongoDB. And CafeManager — a complete café management system with Node.js, Mongoose and Angular.
+                I work across React.js, Next.js, Node.js, AWS, MySQL, MongoDB, Redis, and third-party integrations including Stripe, PayPal, Keycloak, and SendGrid.
               </p>
               <p>
                 I love clean code, great UX and solving real problems.

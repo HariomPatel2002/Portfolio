@@ -27,7 +27,7 @@ const ProjectCard = ({ project, index }) => {
       <div className="aspect-video bg-surface-2 overflow-hidden">
         <div className="w-full h-full flex items-center justify-center">
           <div className="text-6xl opacity-20 group-hover:opacity-30 transition-opacity">
-            {project.id === 'musify' ? '🎵' : project.id === 'cafemanager' ? '☕' : project.id === 'tripcraft' ? '✈️' : '🚀'}
+            {project.id === 'visualible' ? '📚' : project.id === 'dynamic-form-builder' ? '🧩' : '📊'}
           </div>
         </div>
       </div>
@@ -60,14 +60,18 @@ const ProjectCard = ({ project, index }) => {
         </ul>
 
         <div className="flex gap-4">
-          <Button variant="secondary" href={project.liveDemo} className="flex-1">
-            <ExternalLink size={16} />
-            Live Demo
-          </Button>
-          <Button variant="ghost" href={project.github} className="flex-1">
-            <GitFork size={16} />
-            GitHub
-          </Button>
+          {project.liveDemo !== '#' && (
+            <Button variant="secondary" href={project.liveDemo} className="flex-1" target="_blank" rel="noopener noreferrer">
+              <ExternalLink size={16} />
+              Live Demo
+            </Button>
+          )}
+          {project.github !== '#' && (
+            <Button variant="ghost" href={project.github} className="flex-1" target="_blank" rel="noopener noreferrer">
+              <GitFork size={16} />
+              GitHub
+            </Button>
+          )}
         </div>
       </div>
     </Tilt>

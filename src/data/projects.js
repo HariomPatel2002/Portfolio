@@ -1,56 +1,52 @@
 export const projects = [
   {
-    id: 'musify',
-    badge: 'Full Stack • MERN',
-    title: 'Musify',
-    subtitle: 'Spotify-like Music Streaming Platform',
-    description: 'A complete music streaming web app with song uploads, real-time playback, playlists, artist profiles, admin dashboard and iTunes API integration.',
-    techTags: ['React', 'Node.js', 'MongoDB', 'Redux RTK', 'Cloudinary', 'JWT', 'Tailwind'],
+    id: 'visualible',
+    badge: 'Live Production Platform',
+    title: 'Visualible',
+    subtitle: 'Smart eBook Platform',
+    description: 'Worked on the admin dashboard and backend of Visualible, a live smart eBook platform for user role management and content distribution.',
+    techTags: ['Next.js', 'Node.js', 'Express.js', 'MySQL', 'Redis', 'AWS'],
     features: [
-      'JWT auth with refresh token rotation',
-      'Cloudinary audio/image storage',
-      'Global audio player with queue & equalizer',
-      'Admin dashboard + iTunes API integration'
+      'User role management and content distribution',
+      'Production backend APIs for live traffic',
+      'Redis-backed backend processing'
     ],
-    liveDemo: '#',
-    github: 'https://github.com/HariomPatel2002/Musify',
-    image: '/images/musify-preview.png'
+    liveDemo: 'https://visualible.com',
+    github: '#',
+    image: '/images/visualible-preview.png'
   },
   {
-    id: 'cafemanager',
-    badge: 'Full Stack • Node + Angular',
-    title: 'CafeManager',
-    subtitle: 'Complete Café Management System',
-    description: 'A full café management system with menu management, order tracking, table management, staff roles and sales analytics dashboard.',
-    techTags: ['Angular', 'Node.js', 'MongoDB', 'Mongoose', 'JWT', 'Tailwind'],
-    features: [
-      'Role-based access (admin, staff, cashier)',
-      'Real-time order management',
-      'Mongoose schemas + aggregations',
-      'Sales reports + analytics dashboard'
-    ],
-    liveDemo: '#',
-    github: 'https://github.com/HariomPatel2002/cafe-manager',
-    image: '/images/cafe-preview.png'
-  },
-  {
-    id: 'tripcraft',
+    id: 'dynamic-form-builder',
     badge: 'Full Stack • React + Node',
-    title: 'TripCraft',
-    subtitle: 'Trip Planner Web',
-    description: 'A full-stack travel planning web app for discovering destinations, building day-by-day itineraries, managing group trips, tracking expenses, and getting AI-assisted suggestions.',
-    techTags: ['React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Express', 'Sequelize', 'MySQL', 'AWS S3', 'Google OAuth', 'JWT'],
+    title: 'Dynamic Form Builder',
+    subtitle: 'Branching Multi-Step Forms',
+    description: 'Designed a dynamic form engine with complex branching logic, predictable Redux state, secure authentication, session management, and Stripe payments.',
+    techTags: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Redux Toolkit', 'Stripe', 'JWT'],
     features: [
-      'Destination discovery and search',
-      'Trip creation with day-by-day itinerary planning',
-      'Collaborative trips with members, voting and expense tracking',
-      'Photo uploads via AWS S3',
-      'Packing lists and journal entries',
-      'AI-assisted itinerary and packing suggestions',
-      'Google OAuth + JWT authentication'
+      'Dynamic branching and conditional form rendering',
+      'Redux Toolkit state management across multi-step flows',
+      'HTTP-only cookie authentication and session management',
+      'Stripe payment integration'
     ],
-    liveDemo: '#',
-    github: 'https://github.com/HariomPatel2002/trip-planner-web',
-    image: '/images/tripcraft-preview.png'
+    liveDemo: 'https://www.getformly.com/',
+    github: '#',
+    image: '/images/dynamic-form-preview.png'
+  },
+  {
+    id: 'edtech',
+    badge: 'Full Stack • Analytics',
+    title: 'EdTech Platform',
+    subtitle: 'Academic Analytics and Reporting',
+    description: 'Built backend cron jobs for student leaderboards and end-of-term reports, plus automated performance analytics emails using responsive HTML templates.',
+    techTags: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Cron Jobs', 'HTML5', 'CSS3'],
+    features: [
+      'Weekly student leaderboard automation',
+      'End-of-term academic report generation',
+      'Responsive performance analytics email templates',
+      'Automated student and parent notifications'
+    ],
+    liveDemo: 'https://www.digimaker.com.au/',
+    github: '#',
+    image: '/images/edtech-preview.png'
   }
 ];

@@ -4,7 +4,7 @@ import { TypeAnimation } from 'react-type-animation';
 import { GreenBadge } from './ui/Badge';
 import { Button } from './ui/Button';
 
-const techPills = ['React', 'Angular', 'Node.js', 'MySql', 'MongoDB', 'Tailwind'];
+const techPills = ['React', 'Next.js', 'Node.js', 'MySQL', 'MongoDB', 'AWS'];
 
 export const Hero = () => {
   return (
@@ -45,6 +45,15 @@ export const Hero = () => {
           <GreenBadge>Available for work</GreenBadge>
         </motion.div>
 
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+          className="mb-4 text-lg md:text-xl font-semibold tracking-[0.28em] text-white"
+        >
+          HARIOM PATEL
+        </motion.p>
+
         <div className="overflow-hidden">
           <motion.h1
             initial={{ y: 100 }}
@@ -76,7 +85,7 @@ export const Hero = () => {
           <TypeAnimation
             sequence={[
               'Full Stack Developer', 2000,
-              'React & Angular Engineer', 2000,
+              'React & Next.js Engineer', 2000,
               'Node.js Backend Developer', 2000,
               'AWS Cloud Enthusiast', 2000,
               'Problem Solver', 2000,
